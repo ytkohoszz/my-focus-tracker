@@ -149,6 +149,70 @@
   color: var(--text-muted);
 }
 
+/* Тихий однотаповый баннер закрытия задачи дня */
+.mft-complete-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px 8px 12px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  -electron-corner-smoothing: 60%;
+  background: var(--mft-accent-soft);
+  box-shadow: 0 0 0 0.5px var(--mft-accent-ring);
+}
+
+.mft-complete-banner-text {
+  font-size: 0.78rem;
+  font-weight: 520;
+  color: var(--text-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.mft-complete-banner-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.mft-complete-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 4px 10px;
+  border-radius: 10px !important;
+  font-size: 0.76rem;
+  font-weight: 560;
+  border: none !important;
+  cursor: pointer;
+}
+
+.mft-complete-dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 9px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.mft-complete-dismiss svg {
+  width: 14px;
+  height: 14px;
+}
+
 /* Чипы целей дня */
 .mft-goals-section {
   margin-bottom: 12px;
